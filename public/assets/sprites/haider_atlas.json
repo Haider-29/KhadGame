@@ -1,0 +1,50 @@
+{
+    "frames": {
+        "idle": {
+            "frame": { "x": 47, "y": 145, "w": 169, "h": 508 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 169, "h": 508 },
+            "sourceSize": { "w": 169, "h": 508 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_1": {
+            "frame": { "x": 26, "y": 796, "w": 176, "h": 427 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 427 },
+            "sourceSize": { "w": 176, "h": 427 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_2": {
+            "frame": { "x": 225, "y": 796, "w": 163, "h": 426 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 426 },
+            "sourceSize": { "w": 163, "h": 426 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_3": {
+            "frame": { "x": 412, "y": 797, "w": 200, "h": 426 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 426 },
+            "sourceSize": { "w": 200, "h": 426 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_4": {
+            "frame": { "x": 612, "y": 796, "w": 179, "h": 427 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 179, "h": 427 },
+            "sourceSize": { "w": 179, "h": 427 },
+            "anchor": { "x": 0.5, "y": 1 }
+        }
+    },
+    "meta": {
+        "image": "haider_spritesheet.png",
+        "format": "RGBA8888",
+        "size": { "w": 816, "h": 1312 },
+        "scale": 1
+    }
+}

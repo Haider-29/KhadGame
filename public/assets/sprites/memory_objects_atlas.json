@@ -1,0 +1,50 @@
+{
+    "frames": {
+        "pillow_fort": {
+            "frame": { "x": 97, "y": 130, "w": 966, "h": 595 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 966, "h": 595 },
+            "sourceSize": { "w": 966, "h": 595 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "scissors": {
+            "frame": { "x": 1508, "y": 139, "w": 754, "h": 624 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 754, "h": 624 },
+            "sourceSize": { "w": 754, "h": 624 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "pulao": {
+            "frame": { "x": 152, "y": 1137, "w": 685, "h": 516 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 685, "h": 516 },
+            "sourceSize": { "w": 685, "h": 516 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "textbooks": {
+            "frame": { "x": 750, "y": 1013, "w": 950, "h": 779 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 950, "h": 779 },
+            "sourceSize": { "w": 950, "h": 779 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "goggles": {
+            "frame": { "x": 1585, "y": 1299, "w": 776, "h": 493 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 776, "h": 493 },
+            "sourceSize": { "w": 776, "h": 493 },
+            "anchor": { "x": 0.5, "y": 1 }
+        }
+    },
+    "meta": {
+        "image": "memory_objects.png",
+        "format": "RGBA8888",
+        "size": { "w": 2400, "h": 1792 },
+        "scale": 1
+    }
+}

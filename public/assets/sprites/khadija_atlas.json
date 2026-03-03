@@ -1,0 +1,50 @@
+{
+    "frames": {
+        "idle": {
+            "frame": { "x": 48, "y": 165, "w": 559, "h": 1186 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 559, "h": 1186 },
+            "sourceSize": { "w": 559, "h": 1186 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_1": {
+            "frame": { "x": 607, "y": 165, "w": 489, "h": 883 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 489, "h": 883 },
+            "sourceSize": { "w": 489, "h": 883 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_2": {
+            "frame": { "x": 1096, "y": 164, "w": 421, "h": 884 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 421, "h": 884 },
+            "sourceSize": { "w": 421, "h": 884 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_3": {
+            "frame": { "x": 1517, "y": 164, "w": 418, "h": 885 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 418, "h": 885 },
+            "sourceSize": { "w": 418, "h": 885 },
+            "anchor": { "x": 0.5, "y": 1 }
+        },
+        "walk_4": {
+            "frame": { "x": 1935, "y": 164, "w": 423, "h": 882 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 423, "h": 882 },
+            "sourceSize": { "w": 423, "h": 882 },
+            "anchor": { "x": 0.5, "y": 1 }
+        }
+    },
+    "meta": {
+        "image": "khadija_spritesheet.png",
+        "format": "RGBA8888",
+        "size": { "w": 2400, "h": 1792 },
+        "scale": 1
+    }
+}
